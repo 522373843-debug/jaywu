@@ -2,7 +2,7 @@ name: 每周五企业微信群消息推送
 
 on:
   schedule:
-    - cron: '42 6 * * 5'
+    - cron: '30 5 * * 5'
   workflow_dispatch:
 
 jobs:
